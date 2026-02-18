@@ -1,0 +1,50 @@
+@import "./theme.css";
+
+/* Base reset */
+* {
+  box-sizing: border-box;
+  border-color: var(--color-border);
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  line-height: 1.5;
+}
+
+/* Typography */
+h1 {
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-medium);
+}
+
+h2 {
+  font-size: 1.25rem;
+  font-weight: var(--font-weight-medium);
+}
+
+h3 {
+  font-size: 1.125rem;
+  font-weight: var(--font-weight-medium);
+}
+
+h4,
+label,
+button {
+  font-size: 1rem;
+  font-weight: var(--font-weight-medium);
+}
+
+input {
+  font-size: 1rem;
+  font-weight: var(--font-weight-normal);
+}

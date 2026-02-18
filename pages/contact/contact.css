@@ -1,0 +1,164 @@
+/* ======================================================
+   1. DESIGN TOKENS E GERAL (TEMA DO SITE)
+====================================================== */
+:root {
+  --font-size: 16px;
+  --color-primary-green-soft: #6fbfa2;
+  --color-primary-beige-warm: #f5efe6;
+  --color-neutral-white: #ffffff;
+  --color-neutral-text-primary: #3a3a3a;
+  --color-neutral-text-secondary: #6b6b6b;
+  --color-accent-coral: #f28c7f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-weight: 500;
+  background-color: var(--color-primary-beige-warm);
+  color: var(--color-neutral-text-primary);
+}
+
+/* ======================================================
+   2. MENU (Cabeçalho)
+====================================================== */
+.menu {
+  padding: 6px;
+  color: #ffffff;
+  background-color: var(--color-primary-green-soft);
+  height: 50px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 9999;
+}
+
+.menu ul {
+  margin-left: auto;
+  display: flex;
+  list-style: none;
+}
+
+.name {
+  padding-left: 12px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.paw {
+  padding-left: 12px;
+  width: 32px;
+  height: 32px;
+}
+
+.shoppingcart {
+  width: 20px;
+  height: 20px;
+  margin-right: 24px;
+  margin-left: 8px;
+}
+
+.info_button {
+  text-decoration: none;
+  padding: 10px 20px;
+  color: #ffffff;
+  border-radius: 5px;
+  display: inline-block;
+  font-size: 16px;
+}
+
+.info_button:hover {
+  opacity: 0.8;
+  transition: ease-in-out 300ms;
+}
+
+/* ======================================================
+   3. ESTRUTURA PADRÃO (Intro e Promotions usados como base)
+====================================================== */
+.intro {
+  background-color: #030213;
+  width: 100%;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px; /* Compensar o menu fixo */
+}
+
+.intro_title {
+  font-size: 60px;
+}
+
+.intro_subtitle {
+  font-weight: 400;
+  padding-top: 8px;
+  font-size: 24px;
+}
+
+/* Container padrão de conteúdo */
+.promotions {
+  color: #030213;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+.promotions_title {
+  font-size: 36px;
+}
+
+.promotions_subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  padding-top: 8px;
+}
+
+/* ======================================================
+   4. ESTILOS ESPECÍFICOS DA PÁGINA DE CONTATO
+====================================================== */
+
+/* Ajuste da altura do banner na página de contato */
+.contact_intro {
+  height: 300px;
+}
+
+/* Área da lista de telefones/email */
+.contact_list_area {
+  margin-top: 32px;
+  text-align: center;
+}
+
+/* Estilo da lista (sem bolinhas e com espaçamento) */
+.contact_list {
+  list-style: none;
+  font-size: 18px;
+  line-height: 2;
+  padding: 0;
+}
+
+/* Caixa tracejada onde ficará o formulário futuro */
+.form_placeholder {
+  margin-top: 40px;
+  padding: 40px;
+  border: 2px dashed var(--color-primary-green-soft);
+  border-radius: 12px;
+  background-color: #ffffff;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  color: var(--color-neutral-text-secondary);
+}

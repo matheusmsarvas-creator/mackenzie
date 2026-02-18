@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Título da Página</title>
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="menu">
+        <i data-lucide="paw-print" class="paw"></i>
+        <div class="name">PetShop</div>
+        <ul>
+          <li class="menu_button">
+            <a href="index.html" class="info_button">Início</a>
+            <a href="promotions.html" class="info_button">Promoções</a>
+            <a href="products.html" class="info_button">Produtos</a>
+            <a href="lostanimals.html" class="info_button">Animais Perdidos</a>
+            <a href="adoption.html" class="info_button">Adoção</a>
+            <a href="/pages/contact/contact.html" class="info_button">Fale Conosco</a>
+          </li>
+        </ul>
+        <i data-lucide="shopping-cart" class="shoppingcart"></i>
+      </nav>
+    </header>
+
+    <div class="intro">
+      <div class="intro_title">Tudo para seu Pet em um só lugar</div>
+      <div class="intro_subtitle">
+        Qualidade, carinho e os melhores preços para quem você ama
+      </div>
+      <a class="intro_button" href="#promoções"> Ver Promoções</a>
+    </div>
+
+    <div id="promoções" class="promotions">
+      <div class="promotions_title">🎉 Promoções Imperdíveis</div>
+      <div class="promotions_subtitle">
+        Ofertas especiais para seu melhor amigo
+      </div>
+      <div class="card_area">
+        <div class="promotion_card">
+          <div class="card_head">
+            <i data-lucide="tag" class="tag"></i>
+            50% OFF
+          </div>
+          <div class="card_content">
+            <div class="content_title">Ração Premimum</div>
+            <div class="content_description">
+              Desconto em rações selecionadas de 10kg ou mais
+            </div>
+            <button class="card_button">Aproveitar</button>
+          </div>
+        </div>
+        <div class="promotion_card">
+          <div class="card_head">
+            <i data-lucide="tag" class="tag"></i>
+            Leve 3 Pague 2
+          </div>
+          <div class="card_content">
+            <div class="content_title">Brinquedos</div>
+            <div class="content_description">
+              Na compra de 3 brinquedos, o mais barato sai de graça
+            </div>
+            <button class="card_button">Aproveitar</button>
+          </div>
+        </div>
+        <div class="promotion_card">
+          <div class="card_head">
+            <i data-lucide="tag" class="tag"></i>
+            30% OFF
+          </div>
+          <div class="card_content">
+            <div class="content_title">Banho e Tosa</div>
+            <div class="content_description">
+              Agende já seu horário com desconto especial
+            </div>
+            <button class="card_button">Agendar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="produtos" class="products_section">
+  <div class="section_header">
+    <h2 class="section_title">Catálogo Completo</h2>
+    <p class="section_subtitle">Explore nossa seleção completa de produtos para seu pet</p>
+  </div>
+
+  <div id="video-demonstrativo" class="video_section">
+    <div class="video_container">
+      <video controls width="100%">
+        <source src="../../assets/video/Cachorro_Corre_Atrás_de_Frisbee.mp4" type="video/mp4">
+        Seu navegador não suporta vídeos.
+      </video>
+    </div>
+  </div>
+
+  <div class="search_wrapper">
+    <div class="search_box">
+      <i data-lucide="search" class="search_icon"></i>
+      <input type="text" placeholder="Buscar produtos..." class="search_input">
+    </div>
+  </div>
+
+  <div class="catalog_container">
+    
+    <aside class="sidebar_filter">
+      <div class="filter_header">
+        <div class="filter_title_icon">
+            <i data-lucide="filter" style="width: 20px;"></i>
+            <h3>Filtros</h3>
+        </div>
+        <span class="clear_filter" onclick="resetFilters()">Limpar</span>
+      </div>
+
+      <div class="filter_group">
+        <h4>Categoria</h4>
+        <ul id="filter-category">
+          <li class="filter_item active" onclick="selectFilter(this)"><span class="radio_circle"></span> Todos</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Alimentação</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Acessórios</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Brinquedos</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Camas</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Higiene</li>
+        </ul>
+      </div>
+
+      <div class="filter_group">
+        <h4>Para</h4>
+        <ul id="filter-pet">
+          <li class="filter_item active" onclick="selectFilter(this)"><span class="radio_circle"></span> Todos</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Cão</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Gato</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Ambos</li>
+        </ul>
+      </div>
+
+      <div class="filter_group">
+        <h4>Faixa de Preço</h4>
+        <ul id="filter-price">
+          <li class="filter_item active" onclick="selectFilter(this)"><span class="radio_circle"></span> Todos</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Até R$ 50</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> R$ 51 - R$ 150</li>
+          <li class="filter_item" onclick="selectFilter(this)"><span class="radio_circle"></span> Acima de R$ 300</li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="products_grid">
+      
+      <div class="product_card">
+        <div class="card_image_box">
+          <span class="badge_pet">Cão</span>
+          <img src="../../assets/image/racao.jpg" alt="Ração" class="p_image">
+        </div>
+        <div class="card_details">
+          <span class="category_tag">Alimentação</span>
+          <h3 class="p_title">Ração Premium Cães 15kg</h3>
+          <div class="p_actions">
+            <span class="p_price">R$ 189,90</span>
+            <button class="btn_cart"><i data-lucide="shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product_card">
+        <div class="card_image_box">
+          <span class="badge_pet">Gato</span>
+          <img src="../../assets/image/racao.jpg" alt="Cama" class="p_image">
+        </div>
+        <div class="card_details">
+          <span class="category_tag">Camas</span>
+          <h3 class="p_title">Cama Iglu Confort</h3>
+          <div class="p_actions">
+            <span class="p_price">R$ 149,90</span>
+            <button class="btn_cart"><i data-lucide="shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product_card">
+        <div class="card_image_box">
+          <span class="badge_pet">Ambos</span>
+          <img src="../../assets/image/racao.jpg" alt="Bebedouro" class="p_image">
+        </div>
+        <div class="card_details">
+          <span class="category_tag">Acessórios</span>
+          <h3 class="p_title">Bebedouro Fonte 2L</h3>
+          <div class="p_actions">
+            <span class="p_price">R$ 139,90</span>
+            <button class="btn_cart"><i data-lucide="shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+      
+       <a href="products.html" class="see_more_card">
+        <div class="see_more_content">
+            <div class="icon_circle">
+                <i data-lucide="arrow-right" style="width: 32px; height: 32px;"></i>
+            </div>
+            <h3>Ver tudo</h3>
+        </div>
+      </a>
+
+    </div> </div> <script>
+    function selectFilter(element) {
+      const parentUl = element.parentElement;
+      const items = parentUl.getElementsByClassName('filter_item');
+      for (let item of items) {
+        item.classList.remove('active');
+      }
+      element.classList.add('active');
+    }
+  </script>
+</div>
+    </div>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
